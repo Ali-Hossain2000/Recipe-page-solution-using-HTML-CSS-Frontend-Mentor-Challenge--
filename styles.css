@@ -151,10 +151,11 @@ header p {
 }
 
 
-@media (min-width: 1500px) {
+@media (min-width: 650px) {
     #root-div {
         width: 30%;
     }
 }
   
+
 
